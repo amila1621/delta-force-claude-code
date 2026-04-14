@@ -26,7 +26,7 @@ Delta Force is a set of Claude Code agent doctrine files that turn Claude into a
 
 ```bash
 # 1. Clone into your project's .claude folder
-git clone https://github.com/yourusername/delta-force-claude-code .claude-delta
+git clone https://github.com/amila1621/delta-force-claude-code .claude-delta
 
 # 2. Copy the agents and commands into your project
 cp -r .claude-delta/.claude/agents  .claude/
